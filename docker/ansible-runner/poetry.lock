@@ -756,20 +756,20 @@ msrestazure = ">=0.4.32,<2.0.0"
 
 [[package]]
 name = "azure-mgmt-batch"
-version = "5.0.1"
+version = "20.0.0"
 description = "Microsoft Azure Batch Management Client Library for Python"
 optional = false
-python-versions = "*"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "azure-mgmt-batch-5.0.1.zip", hash = "sha256:6e375ecdd5966ee9ee45b29c90a806388c27ceacc2cbd6dd406ff311b5d7da72"},
-    {file = "azure_mgmt_batch-5.0.1-py2.py3-none-any.whl", hash = "sha256:d942e225180d07aae07a43e489ae0acbacd92651be3a019f4eb330a587028161"},
+    {file = "azure_mgmt_batch-20.0.0-py3-none-any.whl", hash = "sha256:fe73707a4c1a8627ed2c1080b2e646a8305b23742f7ce2d15ef7c66db2f12a8f"},
+    {file = "azure_mgmt_batch-20.0.0.tar.gz", hash = "sha256:d163fa9c6a49cbe0df050848047405f01fad30a634b4cc0a44fb1fc95e796209"},
 ]
 
 [package.dependencies]
-azure-common = ">=1.1,<2.0"
-azure-mgmt-nspkg = ">=2.0.0"
-msrestazure = ">=0.4.27,<2.0.0"
+azure-mgmt-core = ">=1.6.0"
+isodate = ">=0.6.1"
+typing-extensions = ">=4.6.0"
 
 [[package]]
 name = "azure-mgmt-cdn"
@@ -3848,4 +3848,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "~3.12"
-content-hash = "dd21eba6a852f6184612dcec026fdb7f89ff5df41ea5bea19e575c63aac11d07"
+content-hash = "6a61594a284e022955467199fe845c1d93358b1221bddb2749a19916e4faa14b"

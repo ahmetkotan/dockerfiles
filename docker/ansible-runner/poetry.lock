@@ -976,20 +976,20 @@ typing-extensions = ">=4.6.0"
 
 [[package]]
 name = "azure-mgmt-iothub"
-version = "0.7.0"
-description = "Microsoft Azure IoTHub Management Client Library for Python"
+version = "5.0.0"
+description = "Microsoft Azure Iothub Management Client Library for Python"
 optional = false
-python-versions = "*"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "azure-mgmt-iothub-0.7.0.zip", hash = "sha256:a0055fa6ec7a8d6dc9458605878d04d229f57f248096e54bc82dbe4c16d17634"},
-    {file = "azure_mgmt_iothub-0.7.0-py2.py3-none-any.whl", hash = "sha256:a8f0be29f926a96802f734e690b51d64e7c713dc0324b12c15c7c378b9c98d95"},
+    {file = "azure_mgmt_iothub-5.0.0-py3-none-any.whl", hash = "sha256:77650adcc8f9d4719f03d2bcef3fa0bfc445f5b6a3b1649d63a8ecc9c6e08a5e"},
+    {file = "azure_mgmt_iothub-5.0.0.tar.gz", hash = "sha256:58f2c24938c195b32c05a29a38ac3ae161f4d4b7ba688e0f77525fa285ca25db"},
 ]
 
 [package.dependencies]
-azure-common = ">=1.1,<2.0"
-msrest = ">=0.5.0"
-msrestazure = ">=0.4.32,<2.0.0"
+azure-mgmt-core = ">=1.6.0"
+isodate = ">=0.6.1"
+typing-extensions = ">=4.6.0"
 
 [[package]]
 name = "azure-mgmt-keyvault"
@@ -3848,4 +3848,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "~3.12"
-content-hash = "dd21eba6a852f6184612dcec026fdb7f89ff5df41ea5bea19e575c63aac11d07"
+content-hash = "90b6854bcaa6ab6802f77ec5572a83645d678047aa46281867156bde2719207f"

@@ -841,14 +841,14 @@ msrestazure = ">=0.4.32,<2.0.0"
 
 [[package]]
 name = "azure-mgmt-containerservice"
-version = "41.5.0"
+version = "41.9.0"
 description = "Microsoft Azure Containerservice Management Client Library for Python"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "azure_mgmt_containerservice-41.5.0-py3-none-any.whl", hash = "sha256:f8dee6f5006c6a42a4470bea3546bb127e7e1b642c863662947a9047c426d0b9"},
-    {file = "azure_mgmt_containerservice-41.5.0.tar.gz", hash = "sha256:6c1a1bf63ee0b20ed61438d63a8131de487bc7fbff0d4c9e074b33c2f8623f03"},
+    {file = "azure_mgmt_containerservice-41.9.0-py3-none-any.whl", hash = "sha256:0c12efe3517eec09cde0448f74d67872a4d9fab14537fb95d60fe99f3b3e2eeb"},
+    {file = "azure_mgmt_containerservice-41.9.0.tar.gz", hash = "sha256:d25e432b8c40b138edd3744e182419b0bdfeaccfe9476c4aba7373f1a22f8292"},
 ]
 
 [package.dependencies]
@@ -3848,4 +3848,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "~3.12"
-content-hash = "dd21eba6a852f6184612dcec026fdb7f89ff5df41ea5bea19e575c63aac11d07"
+content-hash = "10650ea70f8905d488ae1025510b0df4245767e4f1b007786578b38844f4b566"

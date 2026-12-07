@@ -1114,20 +1114,20 @@ typing-extensions = ">=4.6.0"
 
 [[package]]
 name = "azure-mgmt-notificationhubs"
-version = "7.0.0"
+version = "8.0.0"
 description = "Microsoft Azure Notification Hubs Management Client Library for Python"
 optional = false
-python-versions = "*"
+python-versions = ">=3.7"
 groups = ["main"]
 files = [
-    {file = "azure-mgmt-notificationhubs-7.0.0.zip", hash = "sha256:92ffed71a2999ff5db41afd66c6ba5cfef9d467f732c7bb45b7c41db371c6e4a"},
-    {file = "azure_mgmt_notificationhubs-7.0.0-py2.py3-none-any.whl", hash = "sha256:56cf9e14f56fa1d1fda8e28dadc2f351e2ca532c31916d005f0ec35a5fa3d8f8"},
+    {file = "azure-mgmt-notificationhubs-8.0.0.zip", hash = "sha256:4dd924f4704993e3ebf1d42e2be1cbe0b0d908e695857fa08c4369ae11d0eb36"},
+    {file = "azure_mgmt_notificationhubs-8.0.0-py3-none-any.whl", hash = "sha256:adec3271d5bf014964c98d4c10d84b92606ff4e53ab5c18eaaa39ba3be69cd5d"},
 ]
 
 [package.dependencies]
 azure-common = ">=1.1,<2.0"
-azure-mgmt-core = ">=1.2.0,<2.0.0"
-msrest = ">=0.5.0"
+azure-mgmt-core = ">=1.3.0,<2.0.0"
+msrest = ">=0.6.21"
 
 [[package]]
 name = "azure-mgmt-nspkg"
@@ -3848,4 +3848,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "~3.12"
-content-hash = "dd21eba6a852f6184612dcec026fdb7f89ff5df41ea5bea19e575c63aac11d07"
+content-hash = "f7556c29985c193acc16e32e43c71c22d5bfbbe7a94525e6b5dd334d7e1cd88e"

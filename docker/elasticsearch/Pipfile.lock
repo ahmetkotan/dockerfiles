@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "14c77c98bef9d8243656f4f840599c6ddc1f37060e75773f7da43c52f2e9b461"
+            "sha256": "f7ee03b586d947506531231094a3dd4702ed7063303a12f7b8c08d92c91b2c38"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -18,11 +18,11 @@
     "default": {
         "certifi": {
             "hashes": [
-                "sha256:a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd",
-                "sha256:e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1"
+                "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+                "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
             ],
             "markers": "python_version >= '3.7'",
-            "version": "==2026.10.23"
+            "version": "==2026.11.20"
         },
         "charset-normalizer": {
             "hashes": [
@@ -204,11 +204,11 @@
         },
         "elastic-transport": {
             "hashes": [
-                "sha256:32afed2a70dad80511476c821b2cf823f35a82153289765f6b2e2eb8cb0de099",
-                "sha256:97ab35de878c7f4c7ebf8840cbc8ff1ff01d9dbc0e977e52d82715b155678b4f"
+                "sha256:47bf0ffd2071a2791dae2e1e764af6477aa33ff686e087c96a88512414b7b83b",
+                "sha256:fcd5cf86242317e2dd43cd697694cba606eee8728df878c276c8f511febdf24b"
             ],
             "markers": "python_version >= '3.8'",
-            "version": "==8.19.0"
+            "version": "==8.19.1"
         },
         "elasticsearch": {
             "hashes": [
@@ -221,12 +221,12 @@
         },
         "elasticsearch-dsl": {
             "hashes": [
-                "sha256:300173a42e256f204d39414f3aa373a726c4b0c1b507df57a78cd1d63ba20485",
-                "sha256:bb156cd6240576359440dca4b62183f09e19621e6bb7cc768dfcf8855e26f0a9"
+                "sha256:0522c5bb20c7abae69855109e650bf1166d486cbf706b5e1b29c28936a9102a3",
+                "sha256:763465dba9eae166add10567e924c65730aa122819b08bfe9a077e91b13b30d1"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.8'",
-            "version": "==8.15.4"
+            "version": "==8.18.0"
         },
         "elasticsearch7": {
             "hashes": [

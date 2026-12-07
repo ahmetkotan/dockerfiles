@@ -1303,18 +1303,17 @@ msrest = ">=0.6.21"
 
 [[package]]
 name = "azure-mgmt-storage"
-version = "23.1.0"
+version = "25.3.0"
 description = "Microsoft Azure Storage Management Client Library for Python"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "azure_mgmt_storage-23.1.0-py3-none-any.whl", hash = "sha256:aac9a0c52ff49772b70c033afd54a811bf37d3a7a56b21fc291b795c7bdf43a4"},
-    {file = "azure_mgmt_storage-23.1.0.tar.gz", hash = "sha256:2bdd922f90c92f8f901e732d3463d90cee6617c7f795e0cb47244ecd0ae98b20"},
+    {file = "azure_mgmt_storage-25.3.0-py3-none-any.whl", hash = "sha256:cb26707847202a4eb34d6d4ba621d9f4d0b322b2af1565da6109d2a1ec161b8e"},
+    {file = "azure_mgmt_storage-25.3.0.tar.gz", hash = "sha256:bc4fe1ea26f8c58bf9ca6b365095cfd326d65cefa135dd5f29e09353cb6313ec"},
 ]
 
 [package.dependencies]
-azure-common = ">=1.1"
 azure-mgmt-core = ">=1.6.0"
 isodate = ">=0.6.1"
 typing-extensions = ">=4.6.0"
@@ -3848,4 +3847,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = "~3.12"
-content-hash = "dd21eba6a852f6184612dcec026fdb7f89ff5df41ea5bea19e575c63aac11d07"
+content-hash = "1c675dbb25522cce17e804d6a347ac28ebfda4d4c5fd4bfaba90c0f034de7cc7"

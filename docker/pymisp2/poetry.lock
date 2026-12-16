@@ -644,14 +644,14 @@ files = [
 
 [[package]]
 name = "soupsieve"
-version = "4.1.1"
+version = "4.1.5"
 description = "A modern CSS selector implementation for Beautiful Soup."
 optional = false
 python-versions = ">=3.11.5"
 groups = ["main"]
 files = [
-    {file = "soupsieve-4.1.1-py3-none-any.whl", hash = "sha256:8ff3422dab0b720fb667ee79864d80531a0e57994a13eb701697719ffcb751f6"},
-    {file = "soupsieve-4.1.1.tar.gz", hash = "sha256:b296bd2d2f65b1a78149f3d7bf6736a147d2c9e2dfbde0e4404639d748a02e03"},
+    {file = "soupsieve-4.1.5-py3-none-any.whl", hash = "sha256:dc826c879da19a5f4bac5bc326dbf02972eaae9fb63da33737ffa176112e073e"},
+    {file = "soupsieve-4.1.5.tar.gz", hash = "sha256:ecf116ecab8a6e45683751760e7b0808a830695ee0323ccb297bb25cb2f40646"},
 ]
 
 [[package]]

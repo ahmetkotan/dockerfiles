@@ -790,14 +790,14 @@ urllib3 = ">2.6.0"
 
 [[package]]
 name = "demisto-sdk"
-version = "1.39.14"
+version = "1.39.17"
 description = "\"A Python library for the Demisto SDK\""
 optional = false
 python-versions = "<3.15,>=3.10"
 groups = ["main"]
 files = [
-    {file = "demisto_sdk-1.39.14-py3-none-any.whl", hash = "sha256:ad34ded5ab70751138bd2470bc32113140628f7e497fe88edb97dad0e1a49bbf"},
-    {file = "demisto_sdk-1.39.14.tar.gz", hash = "sha256:679fa2df96c5830a1247b1af09c25c5421834a604085830b00659df47754d4cb"},
+    {file = "demisto_sdk-1.39.17-py3-none-any.whl", hash = "sha256:330a54743de03b5c005f91de80027e821505ea1baec6148c0ca165a04b8642f1"},
+    {file = "demisto_sdk-1.39.17.tar.gz", hash = "sha256:6dbf13b9202a1085ba95e285a2e8f40979a16f4a883d3c859f901ed25860ea36"},
 ]
 
 [package.dependencies]

@@ -1161,14 +1161,14 @@ files = [
 
 [[package]]
 name = "reportlab"
-version = "5.1.2"
+version = "5.2.0"
 description = "The Reportlab Toolkit"
 optional = false
 python-versions = "<4,>=3.10"
 groups = ["main"]
 files = [
-    {file = "reportlab-5.1.2-py3-none-any.whl", hash = "sha256:8ec602de18aff4db94f3b5846f877e66edbcb42969c4100b2ae5dd69a7f3e84e"},
-    {file = "reportlab-5.1.2.tar.gz", hash = "sha256:2d2785281fc435e39fb33eee7f8c10b10ffee626dad9de360310390aacaf2f38"},
+    {file = "reportlab-5.2.0-py3-none-any.whl", hash = "sha256:f4a845887546f3df3fe67b5efc48742daa3bf5540a756921e1e3253f0cd70629"},
+    {file = "reportlab-5.2.0.tar.gz", hash = "sha256:4bb927fdabbff6ec52d4cdf53a2668388c5a9261e509797782772c9cd25a1da2"},
 ]
 
 [package.dependencies]
